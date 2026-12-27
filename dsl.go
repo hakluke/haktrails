@@ -1,4 +1,4 @@
-//curl https://api.securitytrails.com/v1/prototype/dslv2?page=3 -X POST --header "Content-Type: application/json" --header "apikey: 35ZoQkxGLPHIYYgepbnrihU0Km6oS8Uh"  --data "{\"query\": \"QUERYHERE\"}"
+//curl https://api.securitytrails.com/v1/prototype/dslv2?page=3 -X POST --header "Content-Type: application/json" --header "apikey: YOUR_API_KEY"  --data "{\"query\": \"QUERYHERE\"}"
 
 package main
 
